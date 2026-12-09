@@ -25,3 +25,5 @@ Inspired by Michael John Harris’s graduate proseminar, *On the Existence of Tr
 ## Verify
 
 Run `node --test check.mjs` with Node.js 22 or newer. The check runs the app’s mathematical regression cases without a browser.
+
+The coefficient and highlighted-symbol choices follow the board order. The comparison table shows the number of unique ordered pairs for every candidate coefficient.
